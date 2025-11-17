@@ -1,0 +1,938 @@
+{
+  "customer_dim_star": [
+    {
+      "customer_id": 1001,
+      "name": "John Kamau",
+      "age_group": "25\u201334",
+      "gender": "Male",
+      "town": "Naivasha",
+      "county": "Nakuru"
+    },
+    {
+      "customer_id": 1002,
+      "name": "Jane Auma",
+      "age_group": "35\u201344",
+      "gender": "Female",
+      "town": "Gilgil",
+      "county": "Nakuru"
+    },
+    {
+      "customer_id": 1003,
+      "name": "Alice Makena",
+      "age_group": "45\u201354",
+      "gender": "Female",
+      "town": "Chogoria",
+      "county": "Tharaka Nithi"
+    },
+    {
+      "customer_id": 1004,
+      "name": "Peter Ochieng",
+      "age_group": "25\u201334",
+      "gender": "Male",
+      "town": "Kisumu",
+      "county": "Kisumu"
+    },
+    {
+      "customer_id": 1005,
+      "name": "Mary Wanjiku",
+      "age_group": "18\u201324",
+      "gender": "Female",
+      "town": "Nairobi",
+      "county": "Nairobi"
+    },
+    {
+      "customer_id": 1006,
+      "name": "David Kipchoge",
+      "age_group": "35\u201344",
+      "gender": "Male",
+      "town": "Eldoret",
+      "county": "Uasin Gishu"
+    },
+    {
+      "customer_id": 1007,
+      "name": "Grace Akinyi",
+      "age_group": "45\u201354",
+      "gender": "Female",
+      "town": "Mombasa",
+      "county": "Mombasa"
+    },
+    {
+      "customer_id": 1008,
+      "name": "James Mutua",
+      "age_group": "25\u201334",
+      "gender": "Male",
+      "town": "Thika",
+      "county": "Kiambu"
+    },
+    {
+      "customer_id": 1009,
+      "name": "Sarah Njeri",
+      "age_group": "35\u201344",
+      "gender": "Female",
+      "town": "Nakuru",
+      "county": "Nakuru"
+    },
+    {
+      "customer_id": 1010,
+      "name": "Michael Otieno",
+      "age_group": "18\u201324",
+      "gender": "Male",
+      "town": "Kisumu",
+      "county": "Kisumu"
+    }
+  ],
+  "product_dim_star": [
+    {
+      "product_id": 2001,
+      "product_name": "Laptop A",
+      "category": "Electronics",
+      "brand": "Brand X",
+      "price": 500.0
+    },
+    {
+      "product_id": 2002,
+      "product_name": "Smartphone B",
+      "category": "Electronics",
+      "brand": "Brand Y",
+      "price": 300.0
+    },
+    {
+      "product_id": 2003,
+      "product_name": "Chair C",
+      "category": "Furniture",
+      "brand": "Brand Z",
+      "price": 100.0
+    },
+    {
+      "product_id": 2004,
+      "product_name": "Table D",
+      "category": "Furniture",
+      "brand": "Brand Z",
+      "price": 250.0
+    },
+    {
+      "product_id": 2005,
+      "product_name": "Monitor E",
+      "category": "Electronics",
+      "brand": "Brand X",
+      "price": 350.0
+    },
+    {
+      "product_id": 2006,
+      "product_name": "Keyboard F",
+      "category": "Electronics",
+      "brand": "Brand Y",
+      "price": 50.0
+    },
+    {
+      "product_id": 2007,
+      "product_name": "Desk G",
+      "category": "Furniture",
+      "brand": "Brand Z",
+      "price": 400.0
+    },
+    {
+      "product_id": 2008,
+      "product_name": "Mouse H",
+      "category": "Electronics",
+      "brand": "Brand Y",
+      "price": 25.0
+    },
+    {
+      "product_id": 2009,
+      "product_name": "Headphones I",
+      "category": "Electronics",
+      "brand": "Brand X",
+      "price": 150.0
+    },
+    {
+      "product_id": 2010,
+      "product_name": "Sofa J",
+      "category": "Furniture",
+      "brand": "Brand Z",
+      "price": 800.0
+    }
+  ],
+  "time_dim_star": [
+    {
+      "time_id": 1,
+      "year": 2024,
+      "quarter": "Q1",
+      "month": "January",
+      "day": 15,
+      "weekday": "Monday"
+    },
+    {
+      "time_id": 2,
+      "year": 2024,
+      "quarter": "Q1",
+      "month": "February",
+      "day": 10,
+      "weekday": "Saturday"
+    },
+    {
+      "time_id": 3,
+      "year": 2024,
+      "quarter": "Q1",
+      "month": "March",
+      "day": 5,
+      "weekday": "Tuesday"
+    },
+    {
+      "time_id": 4,
+      "year": 2024,
+      "quarter": "Q2",
+      "month": "April",
+      "day": 12,
+      "weekday": "Friday"
+    },
+    {
+      "time_id": 5,
+      "year": 2024,
+      "quarter": "Q2",
+      "month": "May",
+      "day": 20,
+      "weekday": "Monday"
+    },
+    {
+      "time_id": 6,
+      "year": 2024,
+      "quarter": "Q2",
+      "month": "June",
+      "day": 8,
+      "weekday": "Saturday"
+    },
+    {
+      "time_id": 7,
+      "year": 2024,
+      "quarter": "Q3",
+      "month": "July",
+      "day": 15,
+      "weekday": "Monday"
+    },
+    {
+      "time_id": 8,
+      "year": 2024,
+      "quarter": "Q3",
+      "month": "August",
+      "day": 22,
+      "weekday": "Thursday"
+    },
+    {
+      "time_id": 9,
+      "year": 2024,
+      "quarter": "Q3",
+      "month": "September",
+      "day": 10,
+      "weekday": "Tuesday"
+    },
+    {
+      "time_id": 10,
+      "year": 2024,
+      "quarter": "Q4",
+      "month": "October",
+      "day": 5,
+      "weekday": "Saturday"
+    }
+  ],
+  "store_dim_star": [
+    {
+      "store_id": 101,
+      "store_name": "Store 1",
+      "location": "Nakuru",
+      "manager": "Juma"
+    },
+    {
+      "store_id": 102,
+      "store_name": "Store 2",
+      "location": "Kisumu",
+      "manager": "Pamela"
+    },
+    {
+      "store_id": 103,
+      "store_name": "Store 3",
+      "location": "Meru",
+      "manager": "Alima"
+    },
+    {
+      "store_id": 104,
+      "store_name": "Store 4",
+      "location": "Nairobi",
+      "manager": "Robert"
+    },
+    {
+      "store_id": 105,
+      "store_name": "Store 5",
+      "location": "Mombasa",
+      "manager": "Fatuma"
+    },
+    {
+      "store_id": 106,
+      "store_name": "Store 6",
+      "location": "Eldoret",
+      "manager": "Kipchoge"
+    },
+    {
+      "store_id": 107,
+      "store_name": "Store 7",
+      "location": "Thika",
+      "manager": "Wanjiru"
+    },
+    {
+      "store_id": 108,
+      "store_name": "Store 8",
+      "location": "Nakuru",
+      "manager": "Kamau"
+    }
+  ],
+  "sales_fact_star": [
+    {
+      "transaction_id": 1,
+      "customer_id": 1001,
+      "product_id": 2001,
+      "time_id": 1,
+      "store_id": 101,
+      "revenue": 500.0,
+      "units_sold": 10,
+      "discount": 0.05
+    },
+    {
+      "transaction_id": 2,
+      "customer_id": 1002,
+      "product_id": 2002,
+      "time_id": 1,
+      "store_id": 102,
+      "revenue": 300.0,
+      "units_sold": 5,
+      "discount": 0.1
+    },
+    {
+      "transaction_id": 3,
+      "customer_id": 1003,
+      "product_id": 2003,
+      "time_id": 2,
+      "store_id": 103,
+      "revenue": 700.0,
+      "units_sold": 7,
+      "discount": 0.02
+    },
+    {
+      "transaction_id": 4,
+      "customer_id": 1004,
+      "product_id": 2004,
+      "time_id": 3,
+      "store_id": 104,
+      "revenue": 500.0,
+      "units_sold": 2,
+      "discount": 0.0
+    },
+    {
+      "transaction_id": 5,
+      "customer_id": 1005,
+      "product_id": 2005,
+      "time_id": 4,
+      "store_id": 105,
+      "revenue": 700.0,
+      "units_sold": 2,
+      "discount": 0.15
+    },
+    {
+      "transaction_id": 6,
+      "customer_id": 1006,
+      "product_id": 2006,
+      "time_id": 5,
+      "store_id": 106,
+      "revenue": 100.0,
+      "units_sold": 2,
+      "discount": 0.05
+    },
+    {
+      "transaction_id": 7,
+      "customer_id": 1007,
+      "product_id": 2007,
+      "time_id": 6,
+      "store_id": 107,
+      "revenue": 800.0,
+      "units_sold": 2,
+      "discount": 0.1
+    },
+    {
+      "transaction_id": 8,
+      "customer_id": 1008,
+      "product_id": 2008,
+      "time_id": 7,
+      "store_id": 108,
+      "revenue": 50.0,
+      "units_sold": 2,
+      "discount": 0.0
+    },
+    {
+      "transaction_id": 9,
+      "customer_id": 1009,
+      "product_id": 2009,
+      "time_id": 8,
+      "store_id": 101,
+      "revenue": 300.0,
+      "units_sold": 2,
+      "discount": 0.2
+    },
+    {
+      "transaction_id": 10,
+      "customer_id": 1010,
+      "product_id": 2010,
+      "time_id": 9,
+      "store_id": 102,
+      "revenue": 1600.0,
+      "units_sold": 2,
+      "discount": 0.05
+    },
+    {
+      "transaction_id": 11,
+      "customer_id": 1001,
+      "product_id": 2002,
+      "time_id": 10,
+      "store_id": 103,
+      "revenue": 600.0,
+      "units_sold": 2,
+      "discount": 0.1
+    },
+    {
+      "transaction_id": 12,
+      "customer_id": 1002,
+      "product_id": 2003,
+      "time_id": 1,
+      "store_id": 104,
+      "revenue": 200.0,
+      "units_sold": 2,
+      "discount": 0.0
+    },
+    {
+      "transaction_id": 13,
+      "customer_id": 1003,
+      "product_id": 2004,
+      "time_id": 2,
+      "store_id": 105,
+      "revenue": 500.0,
+      "units_sold": 2,
+      "discount": 0.15
+    },
+    {
+      "transaction_id": 14,
+      "customer_id": 1004,
+      "product_id": 2005,
+      "time_id": 3,
+      "store_id": 106,
+      "revenue": 700.0,
+      "units_sold": 2,
+      "discount": 0.05
+    },
+    {
+      "transaction_id": 15,
+      "customer_id": 1005,
+      "product_id": 2006,
+      "time_id": 4,
+      "store_id": 107,
+      "revenue": 100.0,
+      "units_sold": 2,
+      "discount": 0.1
+    },
+    {
+      "transaction_id": 16,
+      "customer_id": 1006,
+      "product_id": 2007,
+      "time_id": 5,
+      "store_id": 108,
+      "revenue": 800.0,
+      "units_sold": 2,
+      "discount": 0.0
+    },
+    {
+      "transaction_id": 17,
+      "customer_id": 1007,
+      "product_id": 2008,
+      "time_id": 6,
+      "store_id": 101,
+      "revenue": 50.0,
+      "units_sold": 1,
+      "discount": 0.05
+    },
+    {
+      "transaction_id": 18,
+      "customer_id": 1008,
+      "product_id": 2009,
+      "time_id": 7,
+      "store_id": 102,
+      "revenue": 300.0,
+      "units_sold": 2,
+      "discount": 0.2
+    },
+    {
+      "transaction_id": 19,
+      "customer_id": 1009,
+      "product_id": 2010,
+      "time_id": 8,
+      "store_id": 103,
+      "revenue": 1600.0,
+      "units_sold": 2,
+      "discount": 0.05
+    },
+    {
+      "transaction_id": 20,
+      "customer_id": 1010,
+      "product_id": 2001,
+      "time_id": 9,
+      "store_id": 104,
+      "revenue": 1000.0,
+      "units_sold": 2,
+      "discount": 0.1
+    }
+  ],
+  "customer_dim_snowflake": [
+    {
+      "customer_id": 1001,
+      "name": "John Kamau",
+      "age_group_id": 2,
+      "gender_id": 1,
+      "town_id": 1
+    },
+    {
+      "customer_id": 1002,
+      "name": "Jane Auma",
+      "age_group_id": 3,
+      "gender_id": 2,
+      "town_id": 2
+    },
+    {
+      "customer_id": 1003,
+      "name": "Alice Makena",
+      "age_group_id": 4,
+      "gender_id": 2,
+      "town_id": 3
+    },
+    {
+      "customer_id": 1004,
+      "name": "Peter Ochieng",
+      "age_group_id": 2,
+      "gender_id": 1,
+      "town_id": 5
+    },
+    {
+      "customer_id": 1005,
+      "name": "Mary Wanjiku",
+      "age_group_id": 1,
+      "gender_id": 2,
+      "town_id": 6
+    },
+    {
+      "customer_id": 1006,
+      "name": "David Kipchoge",
+      "age_group_id": 3,
+      "gender_id": 1,
+      "town_id": 7
+    },
+    {
+      "customer_id": 1007,
+      "name": "Grace Akinyi",
+      "age_group_id": 4,
+      "gender_id": 2,
+      "town_id": 8
+    },
+    {
+      "customer_id": 1008,
+      "name": "James Mutua",
+      "age_group_id": 2,
+      "gender_id": 1,
+      "town_id": 9
+    },
+    {
+      "customer_id": 1009,
+      "name": "Sarah Njeri",
+      "age_group_id": 3,
+      "gender_id": 2,
+      "town_id": 10
+    },
+    {
+      "customer_id": 1010,
+      "name": "Michael Otieno",
+      "age_group_id": 1,
+      "gender_id": 1,
+      "town_id": 5
+    }
+  ],
+  "product_dim_snowflake": [
+    {
+      "product_id": 2001,
+      "product_name": "Laptop A",
+      "category_id": 1,
+      "brand_id": 1
+    },
+    {
+      "product_id": 2002,
+      "product_name": "Smartphone B",
+      "category_id": 1,
+      "brand_id": 2
+    },
+    {
+      "product_id": 2003,
+      "product_name": "Chair C",
+      "category_id": 2,
+      "brand_id": 3
+    },
+    {
+      "product_id": 2004,
+      "product_name": "Table D",
+      "category_id": 2,
+      "brand_id": 3
+    },
+    {
+      "product_id": 2005,
+      "product_name": "Monitor E",
+      "category_id": 1,
+      "brand_id": 1
+    },
+    {
+      "product_id": 2006,
+      "product_name": "Keyboard F",
+      "category_id": 1,
+      "brand_id": 2
+    },
+    {
+      "product_id": 2007,
+      "product_name": "Desk G",
+      "category_id": 2,
+      "brand_id": 3
+    },
+    {
+      "product_id": 2008,
+      "product_name": "Mouse H",
+      "category_id": 1,
+      "brand_id": 2
+    },
+    {
+      "product_id": 2009,
+      "product_name": "Headphones I",
+      "category_id": 1,
+      "brand_id": 1
+    },
+    {
+      "product_id": 2010,
+      "product_name": "Sofa J",
+      "category_id": 2,
+      "brand_id": 3
+    }
+  ],
+  "time_dim_snowflake": [
+    {
+      "time_id": 1,
+      "year": 2024,
+      "quarter_id": 1,
+      "month_id": 1
+    },
+    {
+      "time_id": 2,
+      "year": 2024,
+      "quarter_id": 1,
+      "month_id": 2
+    },
+    {
+      "time_id": 3,
+      "year": 2024,
+      "quarter_id": 1,
+      "month_id": 3
+    },
+    {
+      "time_id": 4,
+      "year": 2024,
+      "quarter_id": 2,
+      "month_id": 4
+    },
+    {
+      "time_id": 5,
+      "year": 2024,
+      "quarter_id": 2,
+      "month_id": 5
+    },
+    {
+      "time_id": 6,
+      "year": 2024,
+      "quarter_id": 2,
+      "month_id": 6
+    },
+    {
+      "time_id": 7,
+      "year": 2024,
+      "quarter_id": 3,
+      "month_id": 7
+    },
+    {
+      "time_id": 8,
+      "year": 2024,
+      "quarter_id": 3,
+      "month_id": 8
+    },
+    {
+      "time_id": 9,
+      "year": 2024,
+      "quarter_id": 3,
+      "month_id": 9
+    },
+    {
+      "time_id": 10,
+      "year": 2024,
+      "quarter_id": 4,
+      "month_id": 10
+    }
+  ],
+  "store_dim_snowflake": [
+    {
+      "store_id": 101,
+      "store_name": "Store 1",
+      "town_id": 1,
+      "manager_id": 1
+    },
+    {
+      "store_id": 102,
+      "store_name": "Store 2",
+      "town_id": 5,
+      "manager_id": 2
+    },
+    {
+      "store_id": 103,
+      "store_name": "Store 3",
+      "town_id": 4,
+      "manager_id": 3
+    },
+    {
+      "store_id": 104,
+      "store_name": "Store 4",
+      "town_id": 6,
+      "manager_id": 4
+    },
+    {
+      "store_id": 105,
+      "store_name": "Store 5",
+      "town_id": 8,
+      "manager_id": 5
+    },
+    {
+      "store_id": 106,
+      "store_name": "Store 6",
+      "town_id": 7,
+      "manager_id": 6
+    },
+    {
+      "store_id": 107,
+      "store_name": "Store 7",
+      "town_id": 9,
+      "manager_id": 7
+    },
+    {
+      "store_id": 108,
+      "store_name": "Store 8",
+      "town_id": 10,
+      "manager_id": 8
+    }
+  ],
+  "sales_fact_snowflake": [
+    {
+      "transaction_id": 1,
+      "customer_id": 1001,
+      "product_id": 2001,
+      "time_id": 1,
+      "store_id": 101,
+      "revenue": 500.0,
+      "units_sold": 10,
+      "discount": 0.05
+    },
+    {
+      "transaction_id": 2,
+      "customer_id": 1002,
+      "product_id": 2002,
+      "time_id": 1,
+      "store_id": 102,
+      "revenue": 300.0,
+      "units_sold": 5,
+      "discount": 0.1
+    },
+    {
+      "transaction_id": 3,
+      "customer_id": 1003,
+      "product_id": 2003,
+      "time_id": 2,
+      "store_id": 103,
+      "revenue": 700.0,
+      "units_sold": 7,
+      "discount": 0.02
+    },
+    {
+      "transaction_id": 4,
+      "customer_id": 1004,
+      "product_id": 2004,
+      "time_id": 3,
+      "store_id": 104,
+      "revenue": 500.0,
+      "units_sold": 2,
+      "discount": 0.0
+    },
+    {
+      "transaction_id": 5,
+      "customer_id": 1005,
+      "product_id": 2005,
+      "time_id": 4,
+      "store_id": 105,
+      "revenue": 700.0,
+      "units_sold": 2,
+      "discount": 0.15
+    },
+    {
+      "transaction_id": 6,
+      "customer_id": 1006,
+      "product_id": 2006,
+      "time_id": 5,
+      "store_id": 106,
+      "revenue": 100.0,
+      "units_sold": 2,
+      "discount": 0.05
+    },
+    {
+      "transaction_id": 7,
+      "customer_id": 1007,
+      "product_id": 2007,
+      "time_id": 6,
+      "store_id": 107,
+      "revenue": 800.0,
+      "units_sold": 2,
+      "discount": 0.1
+    },
+    {
+      "transaction_id": 8,
+      "customer_id": 1008,
+      "product_id": 2008,
+      "time_id": 7,
+      "store_id": 108,
+      "revenue": 50.0,
+      "units_sold": 2,
+      "discount": 0.0
+    },
+    {
+      "transaction_id": 9,
+      "customer_id": 1009,
+      "product_id": 2009,
+      "time_id": 8,
+      "store_id": 101,
+      "revenue": 300.0,
+      "units_sold": 2,
+      "discount": 0.2
+    },
+    {
+      "transaction_id": 10,
+      "customer_id": 1010,
+      "product_id": 2010,
+      "time_id": 9,
+      "store_id": 102,
+      "revenue": 1600.0,
+      "units_sold": 2,
+      "discount": 0.05
+    },
+    {
+      "transaction_id": 11,
+      "customer_id": 1001,
+      "product_id": 2002,
+      "time_id": 10,
+      "store_id": 103,
+      "revenue": 600.0,
+      "units_sold": 2,
+      "discount": 0.1
+    },
+    {
+      "transaction_id": 12,
+      "customer_id": 1002,
+      "product_id": 2003,
+      "time_id": 1,
+      "store_id": 104,
+      "revenue": 200.0,
+      "units_sold": 2,
+      "discount": 0.0
+    },
+    {
+      "transaction_id": 13,
+      "customer_id": 1003,
+      "product_id": 2004,
+      "time_id": 2,
+      "store_id": 105,
+      "revenue": 500.0,
+      "units_sold": 2,
+      "discount": 0.15
+    },
+    {
+      "transaction_id": 14,
+      "customer_id": 1004,
+      "product_id": 2005,
+      "time_id": 3,
+      "store_id": 106,
+      "revenue": 700.0,
+      "units_sold": 2,
+      "discount": 0.05
+    },
+    {
+      "transaction_id": 15,
+      "customer_id": 1005,
+      "product_id": 2006,
+      "time_id": 4,
+      "store_id": 107,
+      "revenue": 100.0,
+      "units_sold": 2,
+      "discount": 0.1
+    },
+    {
+      "transaction_id": 16,
+      "customer_id": 1006,
+      "product_id": 2007,
+      "time_id": 5,
+      "store_id": 108,
+      "revenue": 800.0,
+      "units_sold": 2,
+      "discount": 0.0
+    },
+    {
+      "transaction_id": 17,
+      "customer_id": 1007,
+      "product_id": 2008,
+      "time_id": 6,
+      "store_id": 101,
+      "revenue": 50.0,
+      "units_sold": 1,
+      "discount": 0.05
+    },
+    {
+      "transaction_id": 18,
+      "customer_id": 1008,
+      "product_id": 2009,
+      "time_id": 7,
+      "store_id": 102,
+      "revenue": 300.0,
+      "units_sold": 2,
+      "discount": 0.2
+    },
+    {
+      "transaction_id": 19,
+      "customer_id": 1009,
+      "product_id": 2010,
+      "time_id": 8,
+      "store_id": 103,
+      "revenue": 1600.0,
+      "units_sold": 2,
+      "discount": 0.05
+    },
+    {
+      "transaction_id": 20,
+      "customer_id": 1010,
+      "product_id": 2001,
+      "time_id": 9,
+      "store_id": 104,
+      "revenue": 1000.0,
+      "units_sold": 2,
+      "discount": 0.1
+    }
+  ]
+}
